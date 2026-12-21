@@ -16,6 +16,11 @@ body {
     padding-right: 30px;
 }
 
+a {
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
 a:hover {
     transform: scale(1.05);
 }
