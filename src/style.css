@@ -1,15 +1,4 @@
 
-:root {
-    --bg-color: #151515;
-    --primary-color: #151515;
-    --secondary-color: #fff;
-    --text-color: #fff;
-    --text-color-2: #fff;
-    --text-color-3: rgb(204, 0, 0);
-    --overlay-color: rgb(12 12 12 / 63%);
-}
-
-
 html,
 body {
     height: 100%;
@@ -27,9 +16,8 @@ body {
     padding-right: 30px;
 }
 
-a,
 a:hover {
-    color: var(--text-color);
+    transform: scale(1.05);
 }
 
 p {
@@ -72,6 +60,8 @@ h3 {
 .about {
     margin-top: 10px;
     margin-bottom: 40px;
+    margin-left: 10%;
+    margin-right: 10%;
     text-align: center;
 }
 
